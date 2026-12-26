@@ -1,6 +1,6 @@
 {
 	"Name": "Malaka League",
-	"Version": 1792323430,
+	"Version": 1798282858,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "For items (because i'm lazy) You are only permitted a blue flashlight with brown addons, a blue medkit with brown addons, and a fire cracker (unless the balancing says otherwise)\nAnd for offerings (again cuz i'm lazy) the killer MUST use the Cut Coin, and the survs MUST use Vigo's Shroud, Annotated Blueprint, and Torn blueprint.",
 	"Tiers": [
@@ -13,6 +13,7 @@
 				"5",
 				"52",
 				"7",
+				"324",
 				"13",
 				"16",
 				"17",
@@ -79,6 +80,7 @@
 				"287",
 				"120",
 				"122",
+				"326",
 				"304",
 				"128",
 				"254",
@@ -121,7 +123,6 @@
 				"178",
 				"180",
 				"310",
-				"183",
 				"243",
 				"316",
 				"185",
@@ -130,7 +131,9 @@
 				"188",
 				"189",
 				"215",
+				"322",
 				"256",
+				"323",
 				"317",
 				"195",
 				"199",
@@ -801,7 +804,10 @@
 				109,
 				104
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				9
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -810,7 +816,11 @@
 					"Addons": []
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
 					"Addons": []
@@ -944,16 +954,29 @@
 				154,
 				148
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5,
+				9
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
 					"Addons": []
@@ -1018,7 +1041,8 @@
 			],
 			"ItemWhitelist": [
 				5,
-				0
+				0,
+				9
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -1033,7 +1057,11 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
 					"Addons": []
@@ -1460,7 +1488,7 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				9
+				15
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -1475,14 +1503,14 @@
 					]
 				},
 				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
 					"Addons": [
 						0,
 						1,
 						2
 					]
-				},
-				"Toolbox": {
-					"Addons": []
 				},
 				"Key": {
 					"Addons": []
@@ -1682,8 +1710,10 @@
 				351
 			],
 			"ItemWhitelist": [
+				5,
 				0,
-				5
+				9,
+				15
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -1698,10 +1728,18 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Key": {
 					"Addons": []
@@ -2139,13 +2177,19 @@
 				474,
 				460
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						7,
+						10
+					]
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2203,13 +2247,21 @@
 				493,
 				495
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2408,7 +2460,8 @@
 			],
 			"ItemWhitelist": [
 				0,
-				5
+				5,
+				7
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -2423,7 +2476,10 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						8,
+						11
+					]
 				},
 				"Toolbox": {
 					"Addons": []
@@ -2615,13 +2671,21 @@
 				616,
 				611
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2688,7 +2752,8 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				9
+				9,
+				24
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -2710,7 +2775,10 @@
 					]
 				},
 				"Toolbox": {
-					"Addons": []
+					"Addons": [
+						2,
+						4
+					]
 				},
 				"Key": {
 					"Addons": []
@@ -3191,7 +3259,8 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				9
+				9,
+				15
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -3213,7 +3282,11 @@
 					]
 				},
 				"Toolbox": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Key": {
 					"Addons": []
@@ -3481,19 +3554,37 @@
 				857,
 				854
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5,
+				9,
+				15
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Key": {
 					"Addons": []
@@ -3550,16 +3641,117 @@
 				863,
 				875
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5,
+				9,
+				15
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
 				},
 				"Med-Kit": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
+				},
+				"Toolbox": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
+				},
+				"Key": {
 					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "Secondary Map: Dead Sands",
+			"IsDisabled": false,
+			"Map": [
+				"0"
+			],
+			"BalanceTiers": [
+				0,
+				1,
+				2,
+				3
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				1,
+				2,
+				3
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"26"
+			],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				895,
+				897,
+				889,
+				888,
+				886
+			],
+			"ItemWhitelist": [
+				9,
+				5
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
+				},
+				"Med-Kit": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
 					"Addons": []
